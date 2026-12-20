@@ -11,6 +11,6 @@ Everything pinned below is open source, runs on your own machine, and answers to
 
 Most of my time goes into one data platform, end to end: billions of messages a year through it. Before that, software engineering across healthtech, aesthetics tech, e-government and freelance work.
 
-Same pattern the whole way through: the people who own the data have to understand it first. So that's where I'm putting my time.
+Same pattern the whole way through: the people who own the data have to understand it first. So that's where I'm putting my time, and why I founded [Hard Data House](https://harddatahouse.com).
 
 [hello@jakubroman.com](mailto:hello@jakubroman.com) · [jakubroman.com](https://jakubroman.com) · [LinkedIn](https://www.linkedin.com/in/jakubroman)
